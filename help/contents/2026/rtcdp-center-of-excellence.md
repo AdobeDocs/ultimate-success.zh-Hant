@@ -22,7 +22,7 @@ ht-degree: 1%
 
 如何將對象複雜度轉變為協調動作？ 這場實用的會議為企業架構師和平台擁有者提供了一個框架，讓他們可以圍繞Adobe Experience Platform和Real-Time CDP來組織團隊、擁有權、控管、啟動和測量，好讓業務部門可以更清楚和負責地共同工作。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508597/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508607/?captions=chi_hant&learn=on&enablevpops)
 
 ## 重點提要
 
