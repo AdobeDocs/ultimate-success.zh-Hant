@@ -3,9 +3,9 @@ user-guide-title: Ultimate Success網路研討會資料庫
 breadcrumb-title: Ultimate Success網路研討會資料庫
 user-guide-description: 存取我們為Ultimate Success客戶所設的專家主導專屬網路研討會資料庫，快速掌握可帶來可衡量業務成果的戰略與技術最佳實務。
 nudge: true
-source-git-commit: 35b838f2553e462a3f6e4f202e7440e049adef2f
+source-git-commit: 89b37fcd51edde87045a3fc00048a69285e2f1d6
 workflow-type: tm+mt
-source-wordcount: '322'
+source-wordcount: '327'
 ht-degree: 0%
 ---
 
@@ -71,5 +71,6 @@ ht-degree: 0%
   + {hide-from-toc}[Adobe同事 — 您的AI隊友](../contents/2026/coworker-ai-teammate.md)
   + {hide-from-toc}[將Analytics見解轉換為實驗待處理專案](../contents/2026/analytics-insights-experimentation-backlog.md)
   + {hide-from-toc}[在實務中的Adobe AI代理程式](../contents/2026/adobe-ai-agents-in-practice.md)
-  + {hide-from-toc}[RTCDP卓越中心](..//contents/2026/rtcdp-center-of-excellence.md)
+  + {hide-from-toc}[RTCDP卓越中心](../contents/2026/rtcdp-center-of-excellence.md)
+  + {hide-from-toc}[正在連線Frame.io、Workfront和AEM](../contents/2026/connect-frame-io-workfront-aem.md)
 
